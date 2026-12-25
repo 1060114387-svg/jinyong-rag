@@ -1,0 +1,52 @@
+app:
+  name: 金庸武侠 RAG 对话机器人平台
+  version: 1.0.0
+  debug: false
+  request_timeout: 30
+  token_expire_minutes: 1440
+  login_max_fail: 5
+  login_lock_minutes: 15
+database:
+  url: sqlite:///./storage/app.db
+  echo: false
+storage:
+  chroma_dir: ./storage/chroma
+  upload_dir: ./storage/uploads
+  version_dir: ./storage/versions
+document:
+  allowed_formats: [txt, docx, pdf, md]
+  max_file_size_mb: 50
+  default_chunk_size: 500
+  default_chunk_overlap: 50
+embedding:
+  default_model: BAAI/bge-small-zh-v1.5
+  cache_dir: ./storage/models
+  batch_size: 32
+retrieval:
+  default_top_k: 5
+  default_score_threshold: 0.35
+  max_answer_length: 500
+  timeout_seconds: 30
+chat:
+  max_context_turns: 10
+  max_context_tokens: 2000
+llm:
+  enabled: false
+  base_url: https://open.bigmodel.cn/api/paas/v4/
+  model: glm-4-flash
+  temperature: 0.1
+  max_tokens: 1200
+  timeout: 30
+cache:
+  enabled: false
+  vector_ttl: 3600
+security:
+  sensitive_words: []
+  refusal_keywords: []
+  refusal_message: 这个问题暂不支持回答。
+  question_rewrites: {}
+  dialogue_rules: []
+  corrections: {}
+logs:
+  retention_days: 0
+  auto_cleanup_hours: 6

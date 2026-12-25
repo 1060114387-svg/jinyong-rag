@@ -1,0 +1,24 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "127.0.0.1:8010:8010"
+    environment:
+      INITIAL_ADMIN_PASSWORD: ${INITIAL_ADMIN_PASSWORD:-}
+      APP_SECRET_KEY: ${APP_SECRET_KEY:?Set APP_SECRET_KEY in .env}
+      LLM_ENABLED: ${LLM_ENABLED:-false}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://open.bigmodel.cn/api/paas/v4/}
+      LLM_MODEL: ${LLM_MODEL:-glm-4-flash}
+    volumes:
+      - jinyong_storage:/app/storage
+    restart: on-failure:3
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:5180:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+volumes:
+  jinyong_storage:

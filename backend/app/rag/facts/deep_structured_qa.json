@@ -1,0 +1,1339 @@
+{
+  "standard": "默认以金庸新修版原著为依据；版本差异、原著未明说、影视改编另行标注。",
+  "schema_version": "2",
+  "facts": [
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "谭公",
+        "谭婆"
+      ],
+      "triggers": [
+        "同门师兄",
+        "师兄"
+      ],
+      "aliases": [],
+      "answer": "谭公、谭婆的同门师兄是赵钱孙。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "郭靖",
+        "射箭"
+      ],
+      "triggers": [
+        "蒙古",
+        "神箭手",
+        "师父"
+      ],
+      "aliases": [],
+      "answer": "教郭靖射箭的蒙古神箭手师父是哲别。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "明教",
+        "锐金旗"
+      ],
+      "triggers": [
+        "掌旗使"
+      ],
+      "aliases": [],
+      "answer": "明教锐金旗掌旗使是庄铮。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "潇湘夜雨"
+      ],
+      "triggers": [
+        "外号"
+      ],
+      "aliases": [
+        "莫大",
+        "莫大先生"
+      ],
+      "answer": "“潇湘夜雨”是衡山派莫大先生的外号。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "公孙止",
+        "首徒"
+      ],
+      "triggers": [
+        "叫什么",
+        "是谁",
+        "首徒"
+      ],
+      "aliases": [],
+      "answer": "公孙止的首徒是樊一翁。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "青木堂",
+        "八臂猿猴"
+      ],
+      "triggers": [
+        "是谁",
+        "外号"
+      ],
+      "aliases": [],
+      "answer": "天地会青木堂外号“八臂猿猴”的是徐天川。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "落花流水",
+        "排行第二"
+      ],
+      "triggers": [
+        "是谁"
+      ],
+      "aliases": [],
+      "answer": "《连城诀》“落花流水”四大侠中排行第二的是水岱。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "雪山派",
+        "掌门"
+      ],
+      "triggers": [
+        "是谁",
+        "掌门人"
+      ],
+      "aliases": [],
+      "answer": "《侠客行》中雪山派掌门人是白自在。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "夏雪宜",
+        "情敌"
+      ],
+      "triggers": [
+        "叫什么",
+        "是谁"
+      ],
+      "aliases": [],
+      "answer": "金蛇郎君夏雪宜的情敌是温方山。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "鬼见愁"
+      ],
+      "triggers": [
+        "是谁",
+        "外号"
+      ],
+      "aliases": [],
+      "answer": "《书剑恩仇录》中红花会外号“鬼见愁”的是石双英。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "苏星河",
+        "八位弟子"
+      ],
+      "triggers": [
+        "八友",
+        "合称"
+      ],
+      "aliases": [],
+      "answer": "苏星河的八位弟子合称“函谷八友”。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "全真七子",
+        "排行第六"
+      ],
+      "triggers": [
+        "是谁"
+      ],
+      "aliases": [],
+      "answer": "全真七子排行第六的是郝大通。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "武三通",
+        "长子"
+      ],
+      "triggers": [
+        "叫什么",
+        "是谁"
+      ],
+      "aliases": [],
+      "answer": "武三通的长子叫武敦儒。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "毒手神枭"
+      ],
+      "triggers": [
+        "是谁",
+        "外号"
+      ],
+      "aliases": [],
+      "answer": "《飞狐外传》中外号“毒手神枭”的是石万嗔。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "苗人凤",
+        "妻子"
+      ],
+      "triggers": [
+        "叫什么",
+        "是谁"
+      ],
+      "aliases": [],
+      "answer": "苗人凤的妻子叫南兰。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "太岳四侠",
+        "老大"
+      ],
+      "triggers": [
+        "是谁"
+      ],
+      "aliases": [],
+      "answer": "太岳四侠的老大是烟霞神龙逍遥子。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "李文秀",
+        "青梅竹马"
+      ],
+      "triggers": [
+        "哈萨克",
+        "叫什么"
+      ],
+      "aliases": [],
+      "answer": "李文秀的哈萨克族青梅竹马叫苏普。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "多隆"
+      ],
+      "triggers": [
+        "正职官职",
+        "官职"
+      ],
+      "aliases": [],
+      "answer": "多隆的正职是御前侍卫总管。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "范遥",
+        "汝阳王府"
+      ],
+      "triggers": [
+        "化名"
+      ],
+      "aliases": [],
+      "answer": "范遥在汝阳王府潜伏时化名苦头陀。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "降龙十八掌",
+        "损则有孚"
+      ],
+      "triggers": [
+        "哪一招",
+        "对应"
+      ],
+      "aliases": [],
+      "answer": "降龙十八掌中对应“损则有孚”的是“亢龙有悔”。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "独孤九剑",
+        "枪法"
+      ],
+      "triggers": [
+        "破解",
+        "哪一式"
+      ],
+      "aliases": [],
+      "answer": "独孤九剑中专破枪法的是“破枪式”。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "六脉神剑",
+        "右手小指"
+      ],
+      "triggers": [
+        "对应",
+        "哪一脉"
+      ],
+      "aliases": [],
+      "answer": "六脉神剑里右手小指对应少冲剑。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "打狗棒法",
+        "最后一招"
+      ],
+      "triggers": [
+        "叫什么"
+      ],
+      "aliases": [],
+      "answer": "打狗棒法三十六路最后一招通常作“天下无狗”。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "黯然销魂掌",
+        "拖泥带水"
+      ],
+      "triggers": [
+        "第几招"
+      ],
+      "aliases": [],
+      "answer": "“拖泥带水”是黯然销魂掌的最后一招，常列为第十七招。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "紫霞神功"
+      ],
+      "triggers": [
+        "剑宗",
+        "气宗"
+      ],
+      "aliases": [],
+      "answer": "紫霞神功是华山气宗的核心内功。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "玄冥神掌",
+        "寒毒"
+      ],
+      "triggers": [
+        "克制",
+        "内功"
+      ],
+      "aliases": [],
+      "answer": "玄冥神掌寒毒主要由九阳神功克制、化解。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "金刚不坏体神功"
+      ],
+      "triggers": [
+        "少林七十二绝技",
+        "属于"
+      ],
+      "aliases": [],
+      "answer": "金刚不坏体神功不是通常所列少林七十二绝技之一。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "吸星大法",
+        "传承"
+      ],
+      "triggers": [
+        "北冥神功",
+        "化功大法"
+      ],
+      "aliases": [],
+      "answer": "吸星大法主要被写作与北冥神功、化功大法有渊源：吸内力近北冥，化解异种真气之弊又与化功一路相关。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "一阳指",
+        "四品"
+      ],
+      "triggers": [
+        "基础能力",
+        "对应"
+      ],
+      "aliases": [],
+      "answer": "一阳指四品已属高深境界，可用于点穴、疗伤和隔空指力等实战运用。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "太极拳"
+      ],
+      "triggers": [
+        "拳理",
+        "总纲"
+      ],
+      "aliases": [],
+      "answer": "太极拳核心拳理是以静制动、以柔克刚、后发制人。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "九阴白骨爪",
+        "正统练法"
+      ],
+      "triggers": [
+        "内功",
+        "根基"
+      ],
+      "aliases": [],
+      "answer": "九阴白骨爪的正统练法应以《九阴真经》内功为根基。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "弹指神通"
+      ],
+      "triggers": [
+        "还有谁",
+        "练成"
+      ],
+      "aliases": [],
+      "answer": "除黄药师外，杨过也学会过弹指神通。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "蛤蟆功"
+      ],
+      "triggers": [
+        "忌讳",
+        "打断"
+      ],
+      "aliases": [],
+      "answer": "蛤蟆功运功蓄势时最忌被外力突然打断或岔气。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "乾坤大挪移",
+        "第一层"
+      ],
+      "triggers": [
+        "多少年",
+        "功力基础"
+      ],
+      "aliases": [],
+      "answer": "乾坤大挪移第一层按秘籍所载常人需七年功夫，张无忌因九阳神功大成而迅速练成。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "龙象般若功",
+        "第十层"
+      ],
+      "triggers": [
+        "多少龙象",
+        "龙象之力"
+      ],
+      "aliases": [],
+      "answer": "龙象般若功第十层对应“十龙十象”之力的说法。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "玉女素心剑法"
+      ],
+      "triggers": [
+        "两人同使",
+        "最大威力"
+      ],
+      "aliases": [],
+      "answer": "玉女素心剑法两人同使才能发挥最大威力，一人也可施展但威力和变化不足。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "神照经"
+      ],
+      "triggers": [
+        "独特功效"
+      ],
+      "aliases": [],
+      "answer": "神照经最独特的功效是内力极强，练成后有起死回生般的疗伤、续命效果。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "三花聚顶掌"
+      ],
+      "triggers": [
+        "层级"
+      ],
+      "aliases": [],
+      "answer": "三花聚顶掌是全真派较高层级的掌法，不是入门基础功。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "铁砂掌"
+      ],
+      "triggers": [
+        "外门",
+        "路数"
+      ],
+      "aliases": [],
+      "answer": "铁砂掌属于刚猛外家、掌力硬功一路。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "玄铁重剑",
+        "剑身"
+      ],
+      "triggers": [
+        "刻着",
+        "哪两个字"
+      ],
+      "aliases": [],
+      "answer": "杨过所得玄铁重剑剑身刻有“重剑无锋，大巧不工”等字，不是只刻两个字。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "打狗棒"
+      ],
+      "triggers": [
+        "外观特征",
+        "竹制"
+      ],
+      "aliases": [],
+      "answer": "打狗棒为绿玉竹杖一类，标志性外观是通体碧绿。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "倚天剑",
+        "屠龙刀",
+        "内部"
+      ],
+      "triggers": [
+        "秘籍",
+        "藏着"
+      ],
+      "aliases": [],
+      "answer": "倚天剑中藏《九阴真经》和降龙十八掌精义；屠龙刀中藏《武穆遗书》。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "化尸粉"
+      ],
+      "triggers": [
+        "谁传授",
+        "谁给"
+      ],
+      "aliases": [],
+      "answer": "韦小宝的化尸粉来自海大富。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "金蛇剑",
+        "剑身"
+      ],
+      "triggers": [
+        "图案",
+        "盘着"
+      ],
+      "aliases": [],
+      "answer": "金蛇剑剑身盘曲如蛇，带有金蛇形制。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "连城诀",
+        "剑诀"
+      ],
+      "triggers": [
+        "藏在",
+        "物品"
+      ],
+      "aliases": [],
+      "answer": "《连城诀》的剑诀最初藏在唐诗选辑之中。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "腊八粥",
+        "剧毒"
+      ],
+      "triggers": [
+        "药材",
+        "主料"
+      ],
+      "aliases": [],
+      "answer": "侠客岛腊八粥中含断肠蚀骨腐心草等剧毒药材，配伍后反成大补。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "寒玉床"
+      ],
+      "triggers": [
+        "材质"
+      ],
+      "aliases": [],
+      "answer": "古墓派寒玉床由极寒寒玉打造。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "软猬甲"
+      ],
+      "triggers": [
+        "防御类型"
+      ],
+      "aliases": [],
+      "answer": "软猬甲核心防御是护身防刺、防掌击，并能以倒刺伤敌。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "圣火令",
+        "武功"
+      ],
+      "triggers": [
+        "创始人"
+      ],
+      "aliases": [],
+      "answer": "圣火令上的武功出自波斯山中老人霍山。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "黑白子",
+        "梅庄比剑"
+      ],
+      "triggers": [
+        "兵器"
+      ],
+      "aliases": [],
+      "answer": "令狐冲在梅庄与黑白子比试时用的是剑。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "射雕弓"
+      ],
+      "triggers": [
+        "谁赠予"
+      ],
+      "aliases": [],
+      "answer": "郭靖的射雕弓是成吉思汗赐予他的。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "玉蜂针"
+      ],
+      "triggers": [
+        "毒素",
+        "喂制"
+      ],
+      "aliases": [],
+      "answer": "小龙女的玉蜂针以玉蜂毒喂制。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "神木王鼎"
+      ],
+      "triggers": [
+        "核心作用"
+      ],
+      "aliases": [],
+      "answer": "神木王鼎的核心作用是吸引毒虫，辅助星宿派练毒。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "紫霞秘籍"
+      ],
+      "triggers": [
+        "谁偷走"
+      ],
+      "aliases": [],
+      "answer": "岳不群的《紫霞秘籍》被劳德诺偷走。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "辟邪剑谱",
+        "老宅"
+      ],
+      "triggers": [
+        "什么地方",
+        "找出来"
+      ],
+      "aliases": [],
+      "answer": "林平之的辟邪剑谱藏在林家老宅向阳巷佛堂屋顶袈裟上。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "lookup",
+      "subjects": [
+        "圣火令",
+        "张无忌"
+      ],
+      "triggers": [
+        "哪里学到"
+      ],
+      "aliases": [],
+      "answer": "张无忌是在灵蛇岛从圣火令令牌文字中学到圣火令武功的。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "洪七公",
+        "一阳指"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "洪七公不会一阳指；一阳指是大理段氏和一灯大师一脉武学。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "黄药师",
+        "完整九阴真经"
+      ],
+      "triggers": [
+        "修炼"
+      ],
+      "aliases": [],
+      "answer": "黄药师没有系统修炼完整《九阴真经》。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "段誉",
+        "北冥神功",
+        "完整心法"
+      ],
+      "triggers": [
+        "掌握"
+      ],
+      "aliases": [],
+      "answer": "段誉没有掌握完整北冥神功，只学到帛卷中的部分。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "虚竹",
+        "降龙十八掌"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "虚竹不会以降龙十八掌成名；新修版中他参与传承，但不是正式修炼者。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "郭靖",
+        "左右互搏"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "郭靖会左右互搏术。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "小龙女",
+        "九阴真经"
+      ],
+      "triggers": [
+        "系统修炼"
+      ],
+      "aliases": [],
+      "answer": "小龙女学过《九阴真经》部分内容，但不是系统练全。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "令狐冲",
+        "吸星大法"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "令狐冲会吸星大法。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "张无忌",
+        "太极拳"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "张无忌会太极拳。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "岳不群",
+        "紫霞神功"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "岳不群会紫霞神功。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "林平之",
+        "独孤九剑"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "林平之不会独孤九剑。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "张三丰",
+        "少林派基础武功"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "张三丰少年时在少林随觉远生活，学过少林基础武功，但不是少林正式传法弟子。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "郭襄",
+        "打狗棒法"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "郭襄不会打狗棒法。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "欧阳锋",
+        "蛤蟆功"
+      ],
+      "triggers": [
+        "本命武功"
+      ],
+      "aliases": [],
+      "answer": "欧阳锋的本命代表武功是蛤蟆功。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "一灯大师",
+        "先天功"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "一灯大师得王重阳传授先天功。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "周伯通",
+        "完整九阴真经"
+      ],
+      "triggers": [
+        "修炼"
+      ],
+      "aliases": [],
+      "answer": "周伯通完整接触并修炼过《九阴真经》。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "任我行",
+        "完整葵花宝典"
+      ],
+      "triggers": [
+        "修炼"
+      ],
+      "aliases": [],
+      "answer": "任我行没有修炼完整《葵花宝典》。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "东方不败",
+        "辟邪剑法"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "东方不败练的是《葵花宝典》，不是辟邪剑法。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "宋远桥",
+        "太极拳"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "宋远桥会太极拳。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "灭绝师太",
+        "九阴白骨爪"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "灭绝师太本人不会九阴白骨爪；周芷若后来练过。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "deep_structured_fact",
+      "intent": "yes_no",
+      "subjects": [
+        "陈家洛",
+        "百花错拳"
+      ],
+      "triggers": [
+        "会"
+      ],
+      "aliases": [],
+      "answer": "陈家洛会百花错拳。",
+      "version": "新修版优先；特殊版本题按题面标注"
+    },
+    {
+      "category": "list_fact",
+      "intent": "list",
+      "subjects": [
+        "丐帮四大长老",
+        "核心职位"
+      ],
+      "triggers": [
+        "分别",
+        "哪些",
+        "列出",
+        "核心职位",
+        "五行",
+        "五散人",
+        "四大法王"
+      ],
+      "answer": "丐帮四大长老通常指传功长老、执法长老、掌钵龙头、掌棒龙头。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "list_fact",
+      "intent": "list",
+      "subjects": [
+        "明教五行旗"
+      ],
+      "triggers": [
+        "分别",
+        "哪些",
+        "列出",
+        "核心职位",
+        "五行",
+        "五散人",
+        "四大法王"
+      ],
+      "answer": "明教五行旗分别是锐金旗、巨木旗、洪水旗、烈火旗、厚土旗。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "list_fact",
+      "intent": "list",
+      "subjects": [
+        "明教",
+        "五散人"
+      ],
+      "triggers": [
+        "分别",
+        "哪些",
+        "列出",
+        "核心职位",
+        "五行",
+        "五散人",
+        "四大法王"
+      ],
+      "answer": "明教五散人是彭莹玉、说不得、周颠、张中、冷谦。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "list_fact",
+      "intent": "list",
+      "subjects": [
+        "明教",
+        "四大法王"
+      ],
+      "triggers": [
+        "分别",
+        "哪些",
+        "列出",
+        "核心职位",
+        "五行",
+        "五散人",
+        "四大法王"
+      ],
+      "answer": "明教四大护教法王按排名是紫衫龙王黛绮丝、白眉鹰王殷天正、金毛狮王谢逊、青翼蝠王韦一笑。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "大理皇室",
+        "一阳指",
+        "出家为僧"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是一灯大师，也就是段智兴。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "丐帮",
+        "打狗棒法",
+        "战死在襄阳"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是黄蓉。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "少林",
+        "金刚不坏体",
+        "谢逊"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是空见神僧。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "华山气宗",
+        "掌门",
+        "辟邪剑法"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是岳不群。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "古墓",
+        "玉蜂针",
+        "杨过"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是小龙女。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "明教",
+        "四大法王",
+        "天鹰教"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是白眉鹰王殷天正。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "红花会",
+        "总舵主",
+        "庖丁解牛掌"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是陈家洛。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "星宿派",
+        "用毒",
+        "虚竹制服"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是丁春秋。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "武当",
+        "排行第七",
+        "宋青书杀害"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是莫声谷。",
+      "version": "新修版优先"
+    },
+    {
+      "category": "identity_clue",
+      "intent": "clue_match",
+      "subjects": [
+        "桃花岛",
+        "双腿残疾",
+        "归云庄"
+      ],
+      "triggers": [
+        "这位人物",
+        "是谁",
+        "人物"
+      ],
+      "answer": "这位人物是陆乘风。",
+      "version": "新修版优先"
+    },
+    {
+      "subjects": [
+        "玄冥神掌"
+      ],
+      "triggers": [
+        "主要施展者",
+        "哪两个人"
+      ],
+      "answer": "玄冥神掌的主要施展者是玄冥二老：鹿杖客和鹤笔翁。"
+    }
+  ]
+}

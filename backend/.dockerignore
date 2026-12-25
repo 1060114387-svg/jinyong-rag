@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest-runtime/
+storage/
+tests/
+*.db
+.env
+.env.*
+config/config.yaml
+*.log
+*.pem
+*.key
+.venv/
+venv/
